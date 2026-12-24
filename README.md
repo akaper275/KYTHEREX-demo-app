@@ -2,7 +2,7 @@
 
 How far can a sawmill afford to haul timber? This browser demo lets a procurement forester choose a mill in Montana or Idaho and see how distance, species price and season affect a modeled bid.
 
-**[Open the live field demo](https://squirmywormy275.github.io/KYTHEREX-demo-app/)**
+**[Open the live field demo](https://akaper275.github.io/KYTHEREX-demo-app/)**
 
 ![The field demo showing procurement ranges around Deer Lodge, county inventory and species price ranges](docs/field-demo.png)
 
@@ -17,11 +17,11 @@ How far can a sawmill afford to haul timber? This browser demo lets a procuremen
 
 The demo bundles its model inputs and county outlines in [index.html](index.html). It uses React and Leaflet. There is no application server to configure. The browser fetches libraries, fonts and map tiles on its first online visit. The service worker caches assets for subsequent use. [Offline behavior](sw.js) · [Design decisions](docs/solutions/architecture-decisions/)
 
-Co-founder Alex Kaper maintains this field demo as a companion to the KYTHEREX Python engine. This repository contains the runnable browser experience, its data preparation scripts and offline tests. [Project history](https://github.com/SquirmyWormy275/KYTHEREX-demo-app/commits/main/)
+Co-founder Alex Kaper maintains this field demo as a companion to the KYTHEREX Python engine. This repository contains the runnable browser experience, its data preparation scripts and offline tests. [Project history](https://github.com/akaper275/KYTHEREX-demo-app/commits/main/)
 
 ## Install on iPhone
 
-1. Open [squirmywormy275.github.io/KYTHEREX-demo-app](https://squirmywormy275.github.io/KYTHEREX-demo-app) in Safari
+1. Open [akaper275.github.io/KYTHEREX-demo-app](https://akaper275.github.io/KYTHEREX-demo-app) in Safari
 2. Tap the Share button (square with arrow)
 3. Tap "Add to Home Screen"
 4. Tap "Add"
