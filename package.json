@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/offline.mjs"
+    "test:math": "node --test tests/math.test.mjs",
+    "test:offline": "node tests/offline.mjs",
+    "test": "npm run test:math && npm run test:offline"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

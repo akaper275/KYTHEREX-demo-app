@@ -84,7 +84,7 @@
 ## Decisions Log
 | Date | Decision | Rationale |
 |------|----------|-----------|
-| 2026-03-26 | Initial design system created | Created by /design-consultation with Codex + Claude subagent input |
+| 2026-03-26 | Initial design system created | Established industrial dark instrument palette, typography, and layout tokens |
 | 2026-03-26 | Chartreuse accent (#C8F560) over amber | Polarizing but unforgettable — signals a real design decision in a category where everything is amber/green |
 | 2026-03-26 | Full monospace (JetBrains Mono) | Entire app reads as instrument output. "Measured, not marketed." Short copy means readability tradeoff is minimal. |
 | 2026-03-26 | Cardless hairline layout | Bloomberg terminal density. No card backgrounds, just 1px hairlines and spatial grouping. Increases information density without clutter. |

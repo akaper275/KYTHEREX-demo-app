@@ -119,7 +119,6 @@ const T = {
 
 // --- FINANCIAL SOURCE OF TRUTH v2.3 ---
 // All user-facing pricing/ROI numbers. Change here, nowhere else.
-// See CLAUDE.md and docs/solutions/data-integrity/financial-source-of-truth-v2.3.md
 const FSOT = {
   pricing: { display: "$0.25-$0.75", unit: "PER MBF",
     tiers: [{upTo:20000, rate:0.75}, {upTo:50000, rate:0.50}, {upTo:Infinity, rate:0.25}] },
@@ -129,7 +128,7 @@ const FSOT = {
 };
 
 // --- CONTACT ---
-const CONTACT = { name: "Alex Kaper", phone: "(217) 552-4005", tel: "+12175524005" };
+const CONTACT = { name: "Alex Kaper", label: "github.com/SquirmyWormy275", href: "https://github.com/SquirmyWormy275/KYTHEREX-demo-app" };
 
 // --- MARKET PRICES ---
 // BBER Montana Sawlog Price Report, Q3 2026 (Jul-Sep), statewide survey of mills, $/MBF Scribner delivered.
@@ -731,9 +730,9 @@ function CTAScreen({onBack, mill, mc}) {
     ),
     e('div',{style:{width:'100%',maxWidth:300,marginBottom:24,borderBottom:'1px solid '+T.rule,paddingBottom:24}},
       e('div',{style:{fontSize:13,fontWeight:700,marginBottom:12}},'Want to see it with your numbers?'),
-      e('a',{href:'tel:'+CONTACT.tel,style:{display:'flex',alignItems:'center',gap:8,fontSize:13,color:T.text,textDecoration:'none'}},
-        e(IconPhone,{size:14,color:T.accent}),
-        e('span',null,CONTACT.name+'  ',e('span',{style:{color:T.accent,fontWeight:700}},CONTACT.phone))
+      e('a',{href:CONTACT.href,target:'_blank',rel:'noopener noreferrer',style:{display:'flex',alignItems:'center',gap:8,fontSize:13,color:T.text,textDecoration:'none'}},
+        e(IconRight,{size:14,color:T.accent}),
+        e('span',null,CONTACT.name+'  ',e('span',{style:{color:T.accent,fontWeight:700}},CONTACT.label))
       )
     ),
     e('div',{style:{fontSize:10,color:T.muted,marginBottom:16}},'STRATHEX, INC. | Built in Montana, for Montana.'),
