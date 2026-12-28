@@ -24,7 +24,7 @@ This project tracks a single-file React-from-CDN demo, so entries are coarse.
 - Competition view: classes computed at runtime from distance, season and visible mills (11 of 18
   pre-baked classes disagreed with the drawn rings); dark CARTO tiles; Leaflet chrome restyled to design
   tokens; tiles refill on resize; mill buttons fit on one row. MAP and COMPETITION share one band set.
-- Pricing screen: contact is Alex Kaper, (217) 552-4005; mill-specific subscription estimate from the FSOT
+- Pricing screen: contact is Alex Kaper (contact via GitHub repository); mill-specific subscription estimate from the FSOT
   per-MBF tiers; payback stated against the moisture gap explicitly.
 - Copy: removed "Live" data and "500K iterations" claims; sourced the "why this matters" stats (business
   plan v3.3 citations) and removed the unsourced 41% figure; modeled cost shown in $/MBF.
